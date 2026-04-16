@@ -16,11 +16,11 @@ class: invert
 # Beginner Bondage Workshop
 
 <!-- SLIDES:START -->
-## A 101 on Shibari
+## A 102 on Shibari
 
 ##### FetLife: DoodleMe
 
-###### Mirrors: Diac, simon_fredrikson, orangem
+###### Mirrors: Diac, simon_fredrikson, orangem, min
 <!-- SLIDES:END -->
 
 <!-- HANDOUT:START -->
@@ -72,17 +72,24 @@ Blank Slide...
 
 ## What we learned?
 
-- **Three building blocks:**
-    - A single column
-    - How to modify the single column into a double column
+- **New building blocks:**
     - Reverse tension
-- **Two examples:**
-    - A basic futomomo (leg wrap) using hitches
-    - A basic harness (chest wrap) using reverse tension and hitches
+    - Hitch
+- **Some examples:**
+    - Mermaid Harness (legs together)
+    - A basic futomomo (frog tie)
+    - Bunny ears?
+    - Hog tie?
 
 </div>
 
 <!-- SLIDES:START -->
+---
+
+<div class="blank-slide">
+Blank Slide...
+</div>
+
 ---
 <!-- SLIDES:END -->
 
