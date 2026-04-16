@@ -18,13 +18,13 @@ class: invert
 <!-- SLIDES:START -->
 ## A 101 on Shibari
 
-##### FetLife: DoodleMe & KnottyLola
+##### FetLife: DoodleMe
 
 ###### Mirrors: Diac, simon_fredrikson, orangem
 <!-- SLIDES:END -->
 
 <!-- HANDOUT:START -->
-### A 101 on Shibari by DoodleMe & KnottyLola (FetLife)
+### A 102 on Shibari by DoodleMe (FetLife)
 <!-- HANDOUT:END -->
 
 <!-- SLIDES:START -->
@@ -91,6 +91,8 @@ Blank Slide...
 
 ## Where to learn more?
 - Find your local Peer Rope or Munch
+  - Check RopeLabs website [RopeLabs.org](https://ropelabs.org) for suggestions
+- [TsuriNeko.org](https://tsurineko.org) - our rope space, videos available
 - [FetLife.com](https://fetlife.com) - social network and events
 - [Crash-Restraint.com](https://crash-restraint.com) - free for all tutorials
 - [TheDutchy.com](https://thedutchy.com) - mostly paid tutorials, good beginner content
@@ -109,9 +111,12 @@ Blank Slide...
 ## Free Play and Conclusion
 
 - Please play safe and with consent
-- We were **[DoodleMe](http://fetlife.com/DoodleMe)** and **[KnottyLola](http://fetlife.com/KnottyLola)** (FetLife), questions are welcome there
-- We post photos of our work and information about our lessons there
-- **Assistants:** [diac](http://fetlife.com/diac), celine, [w817](http://fetlife.com/w817), [simon_fredrikson](http://fetlife.com/simon_fredrikson) and [orangem](https://fetlife.com/orangem) on FetLife
-- Extra questions welcome after the session, in RopeLabs village via DECT or on FetLife
+- We are **[DoodleMe](http://fetlife.com/DoodleMe)** (FetLife)
+- We are from RopeLabs assembly [RopeLabs.org/39c9](http://ropelabs.org/39c9) ([RopeLabs](http://fetlife.com/RopeLabs) on FetLife)
+- Working with KinkyGeeks: [KinkyGeeks.de](https://kinkygeeks.de) (c3KinkyGeeks on FetLife)
+- **RopeLabs team:** [diac](http://fetlife.com/diac), celine, [w817](http://fetlife.com/w817), [simon_fredrikson](http://fetlife.com/simon_fredrikson), [orangem](https://fetlife.com/orangem), and [mncat](http://fetlife.com/mncat) on FetLife
+- We post photos of our work and information about our lessons on FetLife (personal, [RopeLabs](http://fetlife.com/RopeLabs) and [Rope Space](http://tsurineko.org))
+- We have rope and safety equipment available to take home on a donation basis
+- Extra questions welcome after the session, via Mastodon, in RopeLabs assembly or on [FetLife](http://fetlife.com/RopeLabs)
 
 </div>
