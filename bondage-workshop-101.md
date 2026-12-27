@@ -90,7 +90,8 @@ Blank Slide...
 - **RopeLabs Rope Jam:** Day 4, 14:00–16:00
   - Practise and share. Be on time, we can't let anyone in once it has started
 - You need a free ticket for each. For the 102, get one at the KinkyGeeks assembly
-- Come and tie with us at the RopeLabs assembly: Hall B2, ground floor, next to KinkyGeeks
+- Come and nerd out with us at the RopeLabs assembly: Hall B2, ground floor, next to KinkyGeeks
+- We have rope to take home if you'd like, also from this workshop, on a donation basis
 
 </div>
 
