@@ -3,7 +3,7 @@ marp: true
 title: Beginner Bondage Workshop
 description: A 102 on Shibari
 author: DoodleMe
-keywords: shibari, bdsm, 38c3, hacker camp
+keywords: shibari, bdsm, 40c3, hacker camp
 theme: default
 class: invert
 ---
@@ -38,24 +38,7 @@ Blank Slide...
 <!-- SLIDES:END -->
 
 <!-- //// CONSENT //// -->
-<div class="consent-section">
-
-## Example Consent Questions
-
-- **What is the purpose of the scene?** Instructional? Demonstration? Exploratory?
-- **What do you intend to tie?** Share and explain
-- **What mood?** Playful? Serious? Sensual? Demanding? Dark?
-- **How proprietary do you want this scene to be?** Will you ask them to move? Order them? Physically force them to move where you want them to be?
-- **What is their role?** Are they a stranger to you? Are they a play partner? A lover?
-- **How do they want to be treated?** A respected partner? A gift? As prey? An object?
-- **Rules of contact?** Will you be minimizing? Only rope? All up in their business?
-- **Is sex planned?** If yes, how do you both define sex? For this workshop, no.
-- **Aftercare needs?** What do you **both** need to reset after?
-
-<!-- HANDOUT:START -->
-*Adapted From: https://www.theduchy.com/general-negotiation-and-planning/*
-<!-- HANDOUT:END -->
-</div>
+<!-- INCLUDE: shared/consent.md -->
 
 <!-- SLIDES:START -->
 ---
@@ -94,19 +77,7 @@ Blank Slide...
 <!-- SLIDES:END -->
 
 <!-- //// Resources //// -->
-<div class="resources-section">
-
-## Where to learn more?
-- Find your local Peer Rope or Munch
-  - Check RopeLabs website [RopeLabs.org](https://ropelabs.org) for suggestions
-- [TsuriNeko.org](https://tsurineko.org) - our rope space, videos available
-- [FetLife.com](https://fetlife.com) - social network and events
-- [Crash-Restraint.com](https://crash-restraint.com) - free for all tutorials
-- [TheDutchy.com](https://thedutchy.com) - mostly paid tutorials, good beginner content
-- [ShibariStudy.com](https://shibaristudy.com) - only paid tutorials
-- [Google ;-)](https://lmgtfy.app/?q=learn+shibari)
-
-</div>
+<!-- INCLUDE: shared/resources.md -->
 
 <!-- SLIDES:START -->
 ---
@@ -119,12 +90,6 @@ Blank Slide...
 
 - Please play safe and with consent
 - I was **[DoodleMe](http://fetlife.com/DoodleMe)** (FetLife), questions are welcome there
-- I post photos of our work and information about our lessons there
-- We are from RopeLabs assembly [RopeLabs.org/39c9](http://ropelabs.org/39c9) ([RopeLabs](http://fetlife.com/RopeLabs) on FetLife)
-- Working with KinkyGeeks: [KinkyGeeks.de](https://kinkygeeks.de) (c3KinkyGeeks on FetLife)
-- **RopeLabs team:** [diac](http://fetlife.com/diac), celine, [w817](http://fetlife.com/w817), [simon_fredrikson](http://fetlife.com/simon_fredrikson), [orangem](https://fetlife.com/orangem), and [mncat](http://fetlife.com/mncat) on FetLife
-- We post photos of our work and information about our lessons on FetLife (personal, [RopeLabs](http://fetlife.com/RopeLabs) and [Rope Space](http://tsurineko.org))
-- We have rope and safety equipment available to take home on a donation basis
-- Extra questions welcome after the session, via Mastodon, in RopeLabs assembly or on [FetLife](http://fetlife.com/RopeLabs)
+<!-- INCLUDE: shared/contact.md -->
 
 </div>

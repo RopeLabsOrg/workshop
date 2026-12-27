@@ -1,0 +1,6 @@
+- We are from RopeLabs assembly [RopeLabs.org/40c3](https://ropelabs.org/40c3) ([RopeLabs](http://fetlife.com/RopeLabs) on FetLife)
+- Working with KinkyGeeks: [KinkyGeeks.de](https://kinkygeeks.de) (c3KinkyGeeks on FetLife)
+- **RopeLabs team:** [diac](http://fetlife.com/diac), celine, [w817](http://fetlife.com/w817), [simon_fredrikson](http://fetlife.com/simon_fredrikson), [orangem](https://fetlife.com/orangem), and [mncat](http://fetlife.com/mncat) on FetLife
+- We post photos of our work and information about our lessons on FetLife (personal, [RopeLabs](http://fetlife.com/RopeLabs) and [Rope Space](http://tsurineko.org))
+- We have rope and safety equipment available to take home on a donation basis
+- Extra questions welcome after the session, via Mastodon, in RopeLabs assembly or on [FetLife](http://fetlife.com/RopeLabs)
