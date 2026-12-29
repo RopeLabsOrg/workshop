@@ -58,6 +58,7 @@ Blank Slide...
 - **New building blocks:**
     - Reverse tension
     - Hitch
+    - How to extend rope
 - **Some examples:**
     - Mermaid Harness (legs together)
     - A basic futomomo (frog tie)
