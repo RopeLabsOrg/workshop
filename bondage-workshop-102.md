@@ -18,13 +18,13 @@ class: invert
 <!-- SLIDES:START -->
 ## A 102 on Shibari
 
-##### FetLife: DoodleMe
+##### FetLife: DoodleMe & Min (mncat)
 
-###### Mirrors: Diac, simon_fredrikson, orangem, min
+###### Mirrors: Diac, simon_fredrikson, orangem
 <!-- SLIDES:END -->
 
 <!-- HANDOUT:START -->
-### A 102 on Shibari by DoodleMe (FetLife)
+### A 102 on Shibari by DoodleMe and mncat (FetLife)
 <!-- HANDOUT:END -->
 
 <!-- SLIDES:START -->
@@ -89,7 +89,7 @@ Blank Slide...
 ## Free Play and Conclusion
 
 - Please play safe and with consent
-- I was **[DoodleMe](http://fetlife.com/DoodleMe)** (FetLife), questions are welcome there
+- We are **[DoodleMe](http://fetlife.com/DoodleMe)** and **[mncat](http://fetlife.com/mncat)** (FetLife), questions are welcome there
 <!-- INCLUDE: shared/contact.md -->
 
 </div>
