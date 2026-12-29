@@ -20,7 +20,7 @@ class: invert
 
 ##### FetLife: DoodleMe & Nominoomi
 
-###### Mirrors: w817, orangem & partner
+###### Mirrors: Diac, TwistedByStories, w817, orangem & partner
 <!-- SLIDES:END -->
 
 <!-- HANDOUT:START -->
